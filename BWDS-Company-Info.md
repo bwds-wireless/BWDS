@@ -2,7 +2,6 @@
 
 - **Company Name:** Nad Network Services LLC
 - **DBA:** BWDS – Beersheba Wireless Design Solutions
-- **EIN:** 39-4512959
 - **Business Address:** 13051 Clarksburg Square Rd, Clarksburg, MD 20871, USA
 - **Primary Contact:** Naod Tariku
 - **Phone:** +1 (301) 834-2974 (current, updated 2026-09; superseded the earlier 240-813-8030)
